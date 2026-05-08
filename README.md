@@ -7,6 +7,7 @@ Long-term: Grow into a full-time SOC Analyst, penetration tester, or security en
 I applied to multiple positions across cybersecurity, network development, and IT support roles on LinkedIn. Before applying, I updated my resume in Overleaf to 
 highlight my most relevant work. Each application was tailored to the job description's language and requirements.
 Roles targeted: SOC Analyst Intern, Security Operations Intern, Cybersecurity Analyst Intern, Network Development Intern, Help Desk
+
 Status: Applications submitted — awaiting responses
 
 ## Reflection
